@@ -35,6 +35,8 @@ These are proposed experiments. The historical data cannot establish what caused
 
 ## How I checked the numbers
 
+[Power BI model, DAX measures and validation results](Model.md)
+
 I matched each sales line to one daily USD exchange rate by order date and currency. I counted distinct order IDs to avoid counting multi-item orders more than once.
 
 | Full period | Recalculated from source CSVs | Excel workbook |
