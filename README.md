@@ -6,7 +6,7 @@ Revenue fell from $443.82M in 2023 to $320.63M in 2024. I investigated the 27.8%
 
 [Presentation](RETAIL360_Cinematic_Edition.pptx) · [Python notebook](RETAIL360_Advanced_Analytics.ipynb) · [Power BI and Excel downloads](https://github.com/bdallhasamh980-max/RETAIL360/releases)
 
-![Executive Power BI dashboard](Dashboard.png)
+![Executive Power BI dashboard](Dashboard-preview.svg)
 
 ## Findings
 
